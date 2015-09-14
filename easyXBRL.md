@@ -9,7 +9,7 @@ import imp
 easyxbrl = imp.load_compiled("easyxbrl", "easyxbrl.pyc")
 ---------------------------------------
 
-2. you have to put in a list, the XBRL instance names.
+2. you have to put in a list, the XBRL instance names. There is no limit, but as more files as more processing time
 
 -------- python fragment --------------
 instances = []
@@ -17,10 +17,10 @@ instances.append("../xbrlfiles/fb/fb-20130331.xml")
 instances.append("../xbrlfiles/fb/fb-20130630.xml")
 instances.append("../xbrlfiles/fb/fb-20130930.xml")
 instances.append("../xbrlfiles/fb/fb-20131231.xml")
-# (...) there is no limit, but as more files as more processing time
+
 ---------------------------------------
 
-2. you have to put in another list, the XBRL label file names.
+2. you have to put in another list, the XBRL label file names. If you want to know the element labels, you have to inform every label file is linked to xbrl instance (1st step), in the same sequence.
 
 -------- python fragment --------------
 labels = []
@@ -28,14 +28,12 @@ labels.append("../xbrlfiles/fb/fb-20130331_lab.xml")
 labels.append("../xbrlfiles/fb/fb-20130630_lab.xml")
 labels.append("../xbrlfiles/fb/fb-20130930_lab.xml")
 labels.append("../xbrlfiles/fb/fb-20131231_lab.xml")
-# (...) If you want to know the element labels, you have to inform every label file is linked to xbrl instance (1st step), in the same sequence.
 ---------------------------------------
 
-3. you can to instance the easyXBRL object, after that you can use the easyXBRL methods:
+3. you can to instance the easyXBRL object, after that you can use the easyXBRL methods. If you'd like to get the element labels, you have to put "yes" in the last argument, if you don't want this, just put "no"
 
 -------- python fragment --------------
 ex = easyxbrl.easyxbrl()
-# if you'd like to get the element labels, you have to put "yes" in the last argument.
 listEle = ex.get_allElements(instances,labels,"yes") #"yes"/"no" with/out labels
 ---------------------------------------
 
@@ -59,14 +57,13 @@ Context: FD2012Q4YTD
 Id:  Fact-146C044801D513DA4FE7298E99443B5F
 Decimals:  -6
 Label(s):
-::::: Marketing and sales
-::::: Lang: en-US
-::::: Label: lab_us-gaap_SellingAndMarketingExpenseMember_2FCDBEB5B95402CC25DEFDD72AFF87A0
-:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
-::::: Selling and Marketing Expense [Member]
-::::: Lang: en-US
-::::: Label: lab_us-gaap_SellingAndMarketingExpenseMember_2FCDBEB5B95402CC25DEFDD72AFF87A0
-:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+==== Marketing and sales
+==== Lang: en-US
+==== Label: lab_us-gaap_SellingAndMarketingExpenseMember_2FCDBEB5B95402CC25DEFDD72AFF87A0
+==================================================================
+==== Selling and Marketing Expense [Member]
+==== Lang: en-US
+==== Label: lab_us-gaap_SellingAndMarketingExpenseMember_2FCDBEB5B95402CC25DEFDD72AFF87A0
 ==================================================================
 ==================================================================
 ||||||||||||| Element |||||||||||||
@@ -79,14 +76,13 @@ Context: FD2013Q4YTD
 Id:  Fact-E6155FA1AE069A684D1C298E9B1EDB44
 Decimals:  -6
 Label(s):
-::::: Marketing and sales
-::::: Lang: en-US
-::::: Label: lab_us-gaap_SellingAndMarketingExpenseMember_2FCDBEB5B95402CC25DEFDD72AFF87A0
-:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
-::::: Selling and Marketing Expense [Member]
-::::: Lang: en-US
-::::: Label: lab_us-gaap_SellingAndMarketingExpenseMember_2FCDBEB5B95402CC25DEFDD72AFF87A0
-:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+==== Marketing and sales
+==== Lang: en-US
+==== Label: lab_us-gaap_SellingAndMarketingExpenseMember_2FCDBEB5B95402CC25DEFDD72AFF87A0
+================================================================
+==== Selling and Marketing Expense [Member]
+==== Lang: en-US
+==== Label: lab_us-gaap_SellingAndMarketingExpenseMember_2FCDBEB5B95402CC25DEFDD72AFF87A0
 ==================================================================
 ==================================================================
 ||||||||||||| Element |||||||||||||
@@ -99,12 +95,12 @@ Context: D2011Q4YTD
 Id:  Fact-6B6CD59178AB44C98066298E9A514DFC
 Decimals:  -6
 Label(s):
-::::: Marketing and sales
-::::: Lang: en-US
-::::: Label: lab_us-gaap_SellingAndMarketingExpenseMember_2FCDBEB5B95402CC25DEFDD72AFF87A0
-:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
-::::: Selling and Marketing Expense [Member]
-::::: Lang: en-US
-::::: Label: lab_us-gaap_SellingAndMarketingExpenseMember_2FCDBEB5B95402CC25DEFDD72AFF87A0
-:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+==== Marketing and sales
+==== Lang: en-US
+==== Label: lab_us-gaap_SellingAndMarketingExpenseMember_2FCDBEB5B95402CC25DEFDD72AFF87A0
+================================================================
+==== Selling and Marketing Expense [Member]
+==== Lang: en-US
+==== Label: lab_us-gaap_SellingAndMarketingExpenseMember_2FCDBEB5B95402CC25DEFDD72AFF87A0
+==================================================================
 ==================================================================
