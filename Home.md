@@ -1,10 +1,13 @@
 ![](https://marcioalexandre.files.wordpress.com/2015/09/easyxbrl2-e1442191024597.jpg)
 
-easyXBRL is a XBRL library for in-memory manipulation of the financial data. For using, you just have to inform the XBRL files you'd like to handle so, and use some methods. Below it's easy to understand how you can use it:
+easyXBRL is a XBRL library for financial data in-memory processing. This approach is very interesting for financial ELT and OLAP techniques, in which a high performance is a very important point. So, there is no limits for what you can use it, this library provides every financial data in memory (from XBRL taxonomy), and you can use them as you want.
+
+For using (through python project), you just have to inform the XBRL files you'd like to handle so, and use some methods. Below it's easy to understand how you can use it (please, pay attention to comments in the code):
 
 ![](https://marcioalexandre.files.wordpress.com/2015/09/easyxbrl_howtouse1.jpg)
 
 Following figure illustrates a output fragment, it's not possible to show every element, because the XBRL files are very large.
+
 ![](https://marcioalexandre.files.wordpress.com/2015/09/easyxbrl_output.jpg)
 
 
