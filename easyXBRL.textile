@@ -43,64 +43,22 @@ listEle = ex.get_allElements(instances,labels,"yes") #"yes"/"no" with/out labels
 ex.get_printElements(listEle)
 ---------------------------------------
 
-5. The output of the printing method is like (it's not possible to put all output, because it's more then 1000 elements with its labels:
+5. Output of the printing method:
 
--------- output fragment --------------
-==================================================================
 ||||||||||||| Element |||||||||||||
 File name: ../xbrlfiles/fb/fb-20131231.xml
 Company: FACEBOOK INC
-name: SellingAndMarketingExpense
-value: 896000000
+name: DerivativeNotionalAmount
+value: 1500000000.0
 Unit: usd
-Context: FD2012Q4YTD
-Id:  Fact-146C044801D513DA4FE7298E99443B5F
-Decimals:  -6
+Context: FI2013Q4_us-gaap_DebtInstrumentAxis_fb_AmendedAndRestatedTermLoanMember_us-gaap_DerivativeInstrumentRiskAxis_us-gaap_InterestRateSwapMember_us-gaap_DerivativeInstrumentsGainLossByHedgingRelationshipAxis_us-gaap_CashFlowHedgingMember
+Id:  Fact-10707F1BA8C072D9BACD726E8C95692B
+Decimals:  INF
 Label(s):
-==== Marketing and sales
-==== Lang: en-US
-==== Label: lab_us-gaap_SellingAndMarketingExpenseMember_2FCDBEB5B95402CC25DEFDD72AFF87A0
-==================================================================
-==== Selling and Marketing Expense [Member]
-==== Lang: en-US
-==== Label: lab_us-gaap_SellingAndMarketingExpenseMember_2FCDBEB5B95402CC25DEFDD72AFF87A0
-==================================================================
-==================================================================
-||||||||||||| Element |||||||||||||
-File name: ../xbrlfiles/fb/fb-20131231.xml
-Company: FACEBOOK INC
-name: SellingAndMarketingExpense
-value: 997000000
-Unit: usd
-Context: FD2013Q4YTD
-Id:  Fact-E6155FA1AE069A684D1C298E9B1EDB44
-Decimals:  -6
-Label(s):
-==== Marketing and sales
-==== Lang: en-US
-==== Label: lab_us-gaap_SellingAndMarketingExpenseMember_2FCDBEB5B95402CC25DEFDD72AFF87A0
-================================================================
-==== Selling and Marketing Expense [Member]
-==== Lang: en-US
-==== Label: lab_us-gaap_SellingAndMarketingExpenseMember_2FCDBEB5B95402CC25DEFDD72AFF87A0
-==================================================================
-==================================================================
-||||||||||||| Element |||||||||||||
-File name: ../xbrlfiles/fb/fb-20131231.xml
-Company: FACEBOOK INC
-name: SellingAndMarketingExpense
-value: 393000000
-Unit: usd
-Context: D2011Q4YTD
-Id:  Fact-6B6CD59178AB44C98066298E9A514DFC
-Decimals:  -6
-Label(s):
-==== Marketing and sales
-==== Lang: en-US
-==== Label: lab_us-gaap_SellingAndMarketingExpenseMember_2FCDBEB5B95402CC25DEFDD72AFF87A0
-================================================================
-==== Selling and Marketing Expense [Member]
-==== Lang: en-US
-==== Label: lab_us-gaap_SellingAndMarketingExpenseMember_2FCDBEB5B95402CC25DEFDD72AFF87A0
-==================================================================
-==================================================================
+::::: Notional amount
+::::: Lang: en-US
+::::: Label: lab_invest_DerivativeNotionalAmount_F252E983796EB07263046ED02941A56D
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+::::: Derivative, Notional Amount
+::::: Lang: en-US
+::::: Label: lab_invest_DerivativeNotionalAmount_F252E983796EB07263046ED02941A56D
