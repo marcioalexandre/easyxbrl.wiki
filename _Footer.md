@@ -1,1 +1,1 @@
-https://marcioalexandre.wordpress.com/projects/xbrl-library/
+https://marcioalexandre.wordpress.com/projects/easyxbrl/
