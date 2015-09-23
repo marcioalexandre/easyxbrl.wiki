@@ -6,10 +6,10 @@ This approach is very interesting for ETL (extract, tranform, load) processing, 
 
 For using (through python project), you just have to inform the XBRL files you'd like to handle so, and use some easyXBRL methods. Below it's easy to understand how you can use it (please, pay attention to comments in the code):
 
-![](https://marcioalexandre.files.wordpress.com/2015/09/easyxbrl_screenshot1.jpg)
+[![](https://marcioalexandre.files.wordpress.com/2015/09/easyxbrl_screenshot1.jpg)](https://marcioalexandre.files.wordpress.com/2015/09/easyxbrl_screenshot1.jpg)
 
 Above figure illustrates a output fragment in which it's not possible to show every element, because the XBRL files are very large, but the library ran over five Facebook XBRL instances and theirs Label linkbase, for finding the new labels to accounting elements, which are described in XBRL Schema (xsd file).
 
 Following imagem, it is possible to see how you can load the native financial (XBRL) files through this library. The easyXBRL has a method for printing every XBRL data, however this method is just for python developers test the integration of his application with easyXBRL library.
 
-[![](https://marcioalexandre.files.wordpress.com/2015/09/easyxbrl_howtouse1.jpg)](https://marcioalexandre.files.wordpress.com/2015/09/easyxbrl_howtouse1.jpg)
+[![](https://marcioalexandre.files.wordpress.com/2015/09/easyxbrl_code.jpg)](https://marcioalexandre.files.wordpress.com/2015/09/easyxbrl_code.jpg)
