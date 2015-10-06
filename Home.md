@@ -14,4 +14,4 @@ Above figure illustrates a output fragment in which it's not possible to show ev
 
 Following coding, it is possible to see how you can load the native financial (XBRL) files through this library. The easyXBRL has a method for printing every XBRL data, however this method is just for python developers test the integration of his application with easyXBRL library.
 
-[ [sample.index.py](https://github.com/marcioalexandre/easyxbrl/blob/master/sample/index.py)]
+[ [sample.index.py](https://github.com/marcioalexandre/easyxbrl/blob/master/sample/index.py) ]
