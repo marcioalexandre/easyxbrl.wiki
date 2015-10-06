@@ -1,6 +1,6 @@
 ![](https://marcioalexandre.files.wordpress.com/2015/09/easyxbrllogo_short.jpg)
 
-$Documentation{ [ [easyXBRL0.1](https://marcioalexandre.files.wordpress.com/2015/10/marciosilva_documentation_betaversion0-1.pdf), [easyXBRL0.1.5 (soon)]}
+$Documentation{ [ [easyXBRL0.1](https://marcioalexandre.files.wordpress.com/2015/10/marciosilva_documentation_betaversion0-1.pdf), [easyXBRL0.1.5 (soon)] }
 
 easyXBRL is a python-based XBRL library which allows in-memory processing of financial data presented in native XML documents. 
 
