@@ -4,7 +4,7 @@ $Documentation{ [ [easyXBRL0.1 ](https://marcioalexandre.files.wordpress.com/201
 
 easyXBRL is a python-based XBRL library which allows in-memory processing of financial data presented in native XML documents. 
 
-This approach is very interesting for ETL (extract, tranform, load) processing, OLAP and Data Mining techniques, in which a high performance is a very important point. There are no limits for how you can use it, this library provides every financial data in memory (from XBRL taxonomy), and you can manipulate these data as you want, as easy as a object-oriented python class.
+This approach is very interesting for ETL (extract, tranform, load) processing, OLAP and Data Mining techniques, in which a high performance is a very important point. There are no limits for how you can use it, this library provides every financial data in memory (from XBRL taxonomy), and you can manipulate these data as you want, as easy as an object-oriented python class.
 
 For using (through python project), you just have to inform the XBRL files you'd like to handle so, and use some easyXBRL methods, as folling link: https://github.com/marcioalexandre/easyxbrl/blob/master/sample/index.py.
 
