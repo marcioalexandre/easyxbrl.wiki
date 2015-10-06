@@ -10,7 +10,7 @@ For using (through python project), you just have to inform the XBRL files you'd
 
 Below it's easy to understand how you can work with easyXBRL:
 
-![](https://marcioalexandre.files.wordpress.com/2015/10/easyxbrl_layers.jpg?w=320&h=446)
+![](https://marcioalexandre.files.wordpress.com/2015/10/easyxbrl_layer.jpg?w=320&h=446)
 
 Above figure illustrates a output fragment in which it's not possible to show every element, because the XBRL files are very large, but the library ran over five Facebook XBRL instances and theirs Label linkbase, for finding the new labels to accounting elements, which are described in XBRL Schema (xsd file).
 
