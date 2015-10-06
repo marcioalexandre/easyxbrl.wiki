@@ -1,6 +1,6 @@
 ![](https://marcioalexandre.files.wordpress.com/2015/09/easyxbrllogo_short.jpg)
 
-[easyXBRL Documentation](https://marcioalexandre.files.wordpress.com/2015/10/marciosilva_documentation_betaversion0-1.pdf)
+$Documentation{[[easyXBRL0.1]](https://marcioalexandre.files.wordpress.com/2015/10/marciosilva_documentation_betaversion0-1.pdf), [easyXBRL0.1.5 (soon)]}
 
 easyXBRL is a python-based XBRL library which allows in-memory processing of financial data presented in native XML documents. 
 
@@ -12,6 +12,6 @@ For using (through python project), you just have to inform the XBRL files you'd
 
 Above figure illustrates a output fragment in which it's not possible to show every element, because the XBRL files are very large, but the library ran over five Facebook XBRL instances and theirs Label linkbase, for finding the new labels to accounting elements, which are described in XBRL Schema (xsd file).
 
-Following imagem, it is possible to see how you can load the native financial (XBRL) files through this library. The easyXBRL has a method for printing every XBRL data, however this method is just for python developers test the integration of his application with easyXBRL library.
+Following coding, it is possible to see how you can load the native financial (XBRL) files through this library. The easyXBRL has a method for printing every XBRL data, however this method is just for python developers test the integration of his application with easyXBRL library.
 
-[![](https://marcioalexandre.files.wordpress.com/2015/09/easyxbrl_code.jpg)](https://marcioalexandre.files.wordpress.com/2015/09/easyxbrl_code.jpg)
+[[[sample].[index.py]](https://github.com/marcioalexandre/easyxbrl/blob/master/sample/index.py)]
